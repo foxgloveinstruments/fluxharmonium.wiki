@@ -12,3 +12,5 @@ https://github.com/raspberrypi/pico-setup-windows/blob/master/docs/tutorial.md
 
 https://www.raspberrypi.com/documentation/microcontrollers/debug-probe.html
 
+To avoid unnecessary stress, use a standard RPI Pico and download the [latest build of picoprobe](https://github.com/raspberrypi/picoprobe/releases/latest/download/picoprobe.uf2)
+
